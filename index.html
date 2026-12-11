@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Aulumic - a bit-perfect music player for Windows</title>
+<meta name="description" content="Aulumic is a free, bit-perfect music player for Windows: WASAPI exclusive mode and ASIO, FLAC, DSD, Apple Lossless, Monkey's Audio, MP3 and AAC, with a library, playlists and a remote control. With Aulumic Converter.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aulumic - a bit-perfect music player for Windows">
+<meta property="og:description" content="Free and open source. WASAPI exclusive and ASIO, native DSD, no installation, no extra DLLs.">
+<meta property="og:url" content="https://aulumic.nl/">
+<meta property="og:image" content="https://aulumic.nl/img/02-dark-playing.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/icon.png" alt="" width="32" height="32">Aulumic</a>
+    <nav aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#sound">Sound</a>
+      <a href="#converter">Converter</a>
+      <a href="#download">Download</a>
+      <a href="#help">Help</a>
+      <a href="#community">Community</a>
+    </nav>
+    <button type="button" class="theme-button" id="themeBtn" hidden>Light</button>
+  </div>
+</header>
+
+<main>
+
+<div class="hero wrap">
+  <h1>A bit-perfect music player for Windows</h1>
+  <p class="lead">Aulumic sends music files straight to the DAC, over WASAPI exclusive mode or the DAC's ASIO driver. Out of the box nothing is touched: resampling is off, DSD goes out as DSD, and the only thing in the way is the volume control.</p>
+  <div class="actions">
+    <a class="button primary" href="https://github.com/Aulumic/AulumicNS/releases/latest">Download Aulumic</a>
+    <a class="button" href="https://github.com/Aulumic/AulumicNS">Source code on GitHub</a>
+  </div>
+  <p class="facts">Free and open source (GPLv3) &middot; Windows 10 and 11, 64 bit &middot; No installation</p>
+  <div class="shot-main">
+    <picture class="dark-only">
+      <source srcset="img/53-full-screen.png" media="(max-width: 640px)" width="1920" height="1080">
+      <img src="img/02-dark-playing.png" width="1980" height="1295" alt="The main window of Aulumic: the library tree on the left, the playlist on the right and the Now Playing banner at the top">
+    </picture>
+    <picture class="light-only">
+      <source srcset="img/53-full-screen.png" media="(max-width: 640px)" width="1920" height="1080">
+      <img src="img/04-light-small-banner.png" width="1980" height="1295" alt="The main window of Aulumic in the light theme">
+    </picture>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <h2>One program file, nothing else</h2>
+    <p class="intro">Aulumic is a single program, AulumicNS.exe (NS stands for Native Sound). It needs no installation and no extra DLLs: the decoders, the resampler, the loudness meter and the whole user interface are part of the program. It keeps its settings and library in a folder next to it, and removing it means deleting that folder.</p>
+  </div>
+</section>
+
+<section id="features" class="alt">
+  <div class="wrap">
+    <h2>Features</h2>
+    <p class="intro">Everything a music library needs, built around one idea: the music reaches the DAC unchanged, and the program shows when it doesn't.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Bit-perfect output</h3>
+        <p>WASAPI exclusive mode and ASIO. A badge and the Signal Path window show whether the output is bit-perfect, and every stage between the file and the DAC when it isn't.</p>
+      </div>
+      <div class="card">
+        <h3>File formats and DSD</h3>
+        <p>FLAC, WAV, AIFF, Apple Lossless, Monkey's Audio, MP3, AAC and cue sheets. DSD from DSF and DFF files as native DSD, DoP or PCM; PCM to DSD as an option.</p>
+      </div>
+      <div class="card">
+        <h3>Sound tools</h3>
+        <p>Gapless playback, ReplayGain with a built-in scanner, automatic headroom against clipping, a resampler that can stay off and a five-band tone control.</p>
+      </div>
+      <div class="card">
+        <h3>Library and playlists</h3>
+        <p>A tree of folders, artists, composers, albums and genres, album tiles and search. Playlists and auto-playlists, ratings, a tag editor, and headings for classical works.</p>
+      </div>
+      <div class="card">
+        <h3>Remote control</h3>
+        <p>A phone, tablet or another computer on the home network controls Aulumic in its web browser. No app to install; off until it is switched on.</p>
+      </div>
+      <div class="card">
+        <h3>Look and feel</h3>
+        <p>Dark and light theme, six accent colours, a full screen view, a mini player, touch scrolling and a complete help inside the program.</p>
+      </div>
+    </div>
+    <p class="more"><a href="https://github.com/Aulumic/AulumicNS#what-it-does">The full list of features on GitHub</a></p>
+  </div>
+</section>
+<section id="screenshots">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <p class="intro">Made from a demo library that comes with the program. Click a picture to see it full size.</p>
+    <div class="gallery">
+      <figure class="shot">
+        <a href="img/11-library-tiles.png"><img src="img/11-library-tiles.png" width="1980" height="1295" loading="lazy" alt="The library shown as album tiles"></a>
+        <figcaption>The library as album tiles, next to the playlist.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/12-playlist-works.png"><img src="img/12-playlist-works.png" width="1980" height="1295" loading="lazy" alt="A playlist with classical works under their own headings"></a>
+        <figcaption>Classical music: the movements of each work under a heading.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/53-full-screen.png"><img src="img/53-full-screen.png" width="1920" height="1080" loading="lazy" alt="The full screen view with a large cover"></a>
+        <figcaption>The full screen view.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/24-prefs-8-remote.png"><img src="img/24-prefs-8-remote.png" width="1350" height="1065" loading="lazy" alt="Preferences with the settings of the remote control and its QR code"></a>
+        <figcaption>The remote control is switched on in Preferences; a phone connects by its QR code.</figcaption>
+      </figure>
+      <figure class="shot small">
+        <a href="img/44-signal-path.png"><img src="img/44-signal-path.png" width="705" height="726" loading="lazy" alt="The Signal Path window listing every stage from the file to the DAC"></a>
+        <figcaption>The Signal Path: every stage between the file and the DAC.</figcaption>
+      </figure>
+      <figure class="shot small">
+        <a href="img/46-tone-control.png"><img src="img/46-tone-control.png" width="828" height="834" loading="lazy" alt="The Tone Control window with five bands and its curve"></a>
+        <figcaption>The Tone Control with its curve.</figcaption>
+      </figure>
+      <figure class="shot small">
+        <a href="img/54-mini-player.png"><img src="img/54-mini-player.png" width="630" height="168" loading="lazy" alt="The mini player"></a>
+        <figcaption>The mini player.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="sound" class="alt">
+  <div class="wrap">
+    <h2>Sound quality, with the numbers</h2>
+    <p class="intro">No promises of a better sound: bit-perfect is bit-perfect. Where Aulumic does change the signal, it says so, and what it adds is measured.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Lossless means identical</h3>
+        <p>The built-in lossless decoders are tested to give exactly the samples that were stored, bit for bit.</p>
+      </div>
+      <div class="card">
+        <h3>One calculation, one rounding</h3>
+        <p>Volume, ReplayGain, tone control and resampler are calculated in 64-bit floating point and rounded once, at the very end, with dither.</p>
+      </div>
+      <div class="card">
+        <h3>Measured, not promised</h3>
+        <p>What the resampler adds stays below -150 dB at 24-bit precision. PCM to DSD adds noise at -118 dB for DSD64 and below -200 dB from DSD256 on.</p>
+      </div>
+    </div>
+    <p class="more"><a href="https://github.com/Aulumic/AulumicNS#sound-quality">All the measurements on GitHub</a></p>
+  </div>
+</section>
+<section id="converter">
+  <div class="wrap split">
+    <div>
+      <h2>Aulumic Converter</h2>
+      <p>A second program in the same download. It turns music files into FLAC, WAV, AIFF or DSF, and reads everything Aulumic plays.</p>
+      <ul class="plain">
+        <li>Changes the sample rate or bit depth, or keeps them.</li>
+        <li>Converts PCM to DSD and back.</li>
+        <li>Copies tags and covers along; cue tracks become files of their own.</li>
+        <li>Never touches the original files.</li>
+      </ul>
+      <p>It starts on its own, or from Aulumic: right-click an album or a selection and choose Tools &gt; Convert to another format.</p>
+    </div>
+    <figure class="shot">
+      <a href="img/converter.png"><img src="img/converter.png" width="1770" height="1063" loading="lazy" alt="Aulumic Converter with an album in its list and the FLAC settings at the right"></a>
+    </figure>
+  </div>
+</section>
+
+<section id="limits" class="alt">
+  <div class="wrap">
+    <h2>What it doesn't do</h2>
+    <p class="intro">Aulumic plays music files, unchanged, on Windows. It has no streaming services, internet radio or UPnP, no multichannel output and no plugins. The <a href="https://github.com/Aulumic/AulumicNS#what-it-doesnt-do">full list is on GitHub</a>.</p>
+  </div>
+</section>
+<section id="download">
+  <div class="wrap">
+    <h2>Download</h2>
+    <p class="intro">One zip file holds both programs. The latest version is always on the releases page.</p>
+    <div class="actions left">
+      <a class="button primary" href="https://github.com/Aulumic/AulumicNS/releases/latest">Download the latest version</a>
+      <a class="button" href="https://github.com/Aulumic/AulumicNS/blob/main/ChangeLog.txt">What's new</a>
+    </div>
+    <ol class="steps">
+      <li>Download AulumicNS-&lt;version&gt;-win64.zip from the releases page.</li>
+      <li>Unpack it into a folder of your choice and start AulumicNS.exe. AulumicConverter.exe in the same folder is the converter; keep the two together.</li>
+      <li>The program isn't signed, so Windows SmartScreen may warn the first time: choose More info, then Run anyway.</li>
+    </ol>
+    <p class="note">Needs Windows 10 or 11, 64 bit. To remove Aulumic, delete its folder. Aulumic can check for new versions itself (About &gt; Check for updates); new releases can also be followed in a feed reader at <a href="https://github.com/Aulumic/AulumicNS/releases.atom">github.com/Aulumic/AulumicNS/releases.atom</a>.</p>
+  </div>
+</section>
+
+<section id="help" class="alt">
+  <div class="wrap">
+    <h2>Getting started</h2>
+    <ol class="steps">
+      <li><strong>Add the music:</strong> Main menu &gt; Preferences &gt; Library &gt; Add folder.</li>
+      <li><strong>Choose the output:</strong> click the device name at the bottom right of the main window and pick the DAC. WASAPI devices and ASIO drivers share one list.</li>
+      <li><strong>Play:</strong> double-click an album or a track.</li>
+    </ol>
+    <p>The complete help is inside the program: press F1 in any window to open it at that window's topic. It explains every window and setting and has a chapter on solving problems.</p>
+  </div>
+</section>
+
+<section id="community">
+  <div class="wrap">
+    <h2>Community and support</h2>
+    <p class="intro">Aulumic is a hobby project of a retired developer, shared as it is. There's no support and no promise of fixes or new features, but reports and wishes are read.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Faults</h3>
+        <p>Report them under <a href="https://github.com/Aulumic/AulumicNS/issues">Issues on GitHub</a>.</p>
+      </div>
+      <div class="card">
+        <h3>Wishes and experiences</h3>
+        <p>Share them under <a href="https://github.com/Aulumic/AulumicNS/discussions">Discussions on GitHub</a>.</p>
+      </div>
+      <div class="card">
+        <h3>Forums</h3>
+        <ul>
+          <li><a href="https://hydrogenaudio.org/index.php/topic,130226.0.html">Hydrogenaudio</a></li>
+          <li><a href="https://forum.lazarus.freepascal.org/index.php/topic,75279.0.html">Lazarus forum</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Aulumic is free software under the <a href="https://github.com/Aulumic/AulumicNS/blob/main/LICENSE">GNU General Public License, version 3</a>, without any warranty.</span>
+    <span><a href="privacy.html">Privacy</a> &middot; <a href="https://github.com/Aulumic/AulumicNS">GitHub</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
