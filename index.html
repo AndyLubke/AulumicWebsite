@@ -4,15 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Aulumic - a bit-perfect music player for Windows</title>
-<meta name="description" content="Aulumic is a free, bit-perfect music player for Windows: WASAPI exclusive mode and ASIO, FLAC, DSD, Apple Lossless, Monkey's Audio, MP3 and AAC, with a library, playlists and a remote control. With Aulumic Converter.">
+<title>Aulumic - bit-perfect audiophile music player for Windows</title>
+<meta name="description" content="Aulumic is a free, bit-perfect audiophile music player for Windows: WASAPI exclusive and ASIO, FLAC, DSD and more, with a music library, playlists and a remote control.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Aulumic - a bit-perfect music player for Windows">
+<meta property="og:title" content="Aulumic - bit-perfect audiophile music player for Windows">
 <meta property="og:description" content="Free and open source. WASAPI exclusive and ASIO, native DSD, no installation, no extra DLLs.">
 <meta property="og:url" content="https://aulumic.nl/">
 <meta property="og:image" content="https://aulumic.nl/img/02-dark-playing.png">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="canonical" href="https://aulumic.nl/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Aulumic",
+  "description": "A free, open source, bit-perfect music player for Windows with WASAPI exclusive mode and ASIO output.",
+  "applicationCategory": "MultimediaApplication",
+  "applicationSubCategory": "Music player",
+  "operatingSystem": "Windows 10, Windows 11",
+  "softwareVersion": "1.1.0.30",
+  "url": "https://aulumic.nl/",
+  "downloadUrl": "https://github.com/Aulumic/AulumicNS/releases/latest",
+  "screenshot": "https://aulumic.nl/img/02-dark-playing.png",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+}
+</script>
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="img/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 <script src="theme.js"></script>
@@ -60,7 +78,7 @@
 <section id="about">
   <div class="wrap">
     <h2>What Aulumic is</h2>
-    <p class="intro">A free, open source player made for sound quality: it plays music files as they are, and nothing else.</p>
+    <p class="intro">A free, open source music player for audiophiles, made for sound quality: it plays music files as they are, and nothing else.</p>
     <div class="grid four">
       <div class="card">
         <h3>Free and open source</h3>
@@ -84,7 +102,7 @@
 <section id="features" class="alt">
   <div class="wrap">
     <h2>Features</h2>
-    <p class="intro">Everything a music library needs, built around one idea: the music reaches the DAC unchanged, and the program shows when it doesn't.</p>
+    <p class="intro">Everything a music library needs, for a desktop DAC as much as for a high-end audio system. One idea runs through it: the music reaches the DAC unchanged, and the program shows when it doesn't.</p>
     <div class="grid">
       <div class="card">
         <h3>Bit-perfect output</h3>
@@ -205,8 +223,13 @@
       <a class="button primary" href="https://github.com/Aulumic/AulumicNS/releases/latest">Download the latest version</a>
       <a class="button" href="https://github.com/Aulumic/AulumicNS/blob/main/ChangeLog.txt">What's new</a>
     </div>
-    <ol class="steps">
-      <li>Download AulumicNS-&lt;version&gt;-win64.zip from the releases page.</li>
+    <!-- latest:start (written by UpdateVersion.ps1, do not edit by hand) -->
+    <div class="latest">
+      <p class="latest-title"><strong>Latest version: 1.1.0.30</strong> <span>(11 December 2026)</span></p>
+      <p>This version brings Aulumic Converter, a second program in the same download, and plays Monkey&#39;s Audio files. The remote control has a find line, ratings and Add to playlist. <a href="https://github.com/Aulumic/AulumicNS/releases/tag/v1.1.0.30">All changes of this version</a></p>
+    </div>
+    <!-- latest:end -->
+    <ol class="steps">      <li>Download AulumicNS-&lt;version&gt;-win64.zip from the releases page.</li>
       <li>Unpack it into a folder of your choice and start AulumicNS.exe. AulumicConverter.exe in the same folder is the converter; keep the two together.</li>
       <li>The program isn't signed, so Windows SmartScreen may warn the first time: choose More info, then Run anyway.</li>
     </ol>
