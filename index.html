@@ -59,7 +59,7 @@
 
 <div class="hero wrap">
   <h1>A bit-perfect music player for Windows</h1>
-  <p class="lead">Aulumic sends music files straight to the DAC, over WASAPI exclusive mode or the DAC's ASIO driver. Out of the box nothing is touched: resampling is off, DSD goes out as DSD, and the only thing in the way is the volume control.</p>
+  <p class="lead">Aulumic sends music files straight to the DAC, over WASAPI exclusive mode or the DAC's ASIO driver. With the default settings nothing is touched except the volume control: resampling is off, and DSD goes out as DSD.</p>
   <div class="actions">
     <a class="button primary" href="https://github.com/Aulumic/AulumicNS/releases/latest">Download Aulumic</a>
     <a class="button" href="https://github.com/Aulumic/AulumicNS">Source code on GitHub</a>
@@ -84,11 +84,11 @@
     <div class="grid four">
       <div class="card">
         <h3>Free and open source</h3>
-        <p>Aulumic costs nothing, and its source code is public under the GPLv3. No adverts, no account, no subscription.</p>
+        <p>Aulumic is absolutely free, and its source code is public under the GPLv3. No adverts, no account, no subscription.</p>
       </div>
       <div class="card">
         <h3>Pure audio</h3>
-        <p>The music reaches the DAC exactly as it is in the file: bit-perfect. Whatever can change the sound, apart from the volume control, is off until it is switched on, and the program shows when the output is no longer bit-perfect.</p>
+        <p>The music reaches the DAC completely unaltered: 100% bit-perfect. Everything that can change the sound, apart from the volume control, is off until it's switched on. The program shows when the output is no longer bit-perfect.</p>
       </div>
       <div class="card">
         <h3>Built from its own code</h3>
@@ -96,7 +96,7 @@
       </div>
       <div class="card">
         <h3>Lightweight</h3>
-        <p>One program file, AulumicNS.exe, in a download of about 5 MB. No installation, no extra DLLs, no runtimes to install, no tracking. Settings and library stay in a folder next to the program; deleting that folder removes it.</p>
+        <p>The player is a single program file (AulumicNS.exe), and the whole download, Aulumic Converter included, is about 5 MB. No installation, no extra DLLs, no runtimes to install, no tracking. The settings and library stay in the same folder as the program. To uninstall Aulumic, simply remove the folder.</p>
       </div>
     </div>
   </div>
@@ -104,7 +104,7 @@
 <section id="features" class="alt">
   <div class="wrap">
     <h2>Features</h2>
-    <p class="intro">A music player with a library, for a desktop DAC as much as for a high-end audio system. One idea runs through it: the music reaches the DAC unchanged, and the program shows when it doesn't.</p>
+    <p class="intro">A music player with library management, suitable for a desktop DAC as much as for a high-end audio system. One idea runs through it: the music reaches the DAC unchanged, and the program shows when it doesn't.</p>
     <div class="grid">
       <div class="card">
         <h3>Bit-perfect output</h3>
@@ -112,23 +112,24 @@
       </div>
       <div class="card">
         <h3>File formats and DSD</h3>
-        <p>FLAC, WAV, AIFF, Apple Lossless, Monkey's Audio, MP3, AAC and cue sheets. DSD from DSF and DFF files as native DSD, DoP or PCM; PCM to DSD as an option.</p>
+        <p>Aulumic plays FLAC, WAV, AIFF, Apple Lossless (ALAC), Monkey's Audio (APE), MP3, AAC and cue sheets. DSD is played from DSF and DFF files as native DSD, DoP or PCM; PCM to DSD is also an option.</p>
       </div>
       <div class="card">
         <h3>Sound tools</h3>
-        <p>Gapless playback, ReplayGain with a built-in scanner, automatic headroom against clipping, a resampler that can stay off and a five-band tone control. Aulumic Converter, in the same download, converts music files to FLAC, WAV, AIFF or DSF.</p>
+        <p>Gapless playback between tracks. ReplayGain with a built-in scanner, automatic headroom against clipping, a high-quality resampler and a five-band tone control, each of which can be switched off. Aulumic Converter, in the same download, converts music files to FLAC, WAV, AIFF or DSF.</p>
       </div>
       <div class="card">
         <h3>Library and playlists</h3>
-        <p>A tree of folders, artists, composers, albums and genres, album tiles and search. Playlists and auto-playlists, ratings, a tag editor, and headings for classical works.</p>
+        <p>Browse the library as a tree of folders, artists, composers, albums and genres, or as album tiles with their covers. Search finds tracks across the whole library.</p>
+        <p>Playlists and user-defined auto-playlists can be grouped and sorted in different ways, with ratings, a tag editor and headings for classical works.</p>
       </div>
       <div class="card">
         <h3>Remote control</h3>
-        <p>A phone, tablet or another computer on the home network controls Aulumic in its web browser. No app to install; off until it is switched on.</p>
+        <p>Aulumic has a built-in web server, so a phone, tablet or another computer on the home network can control it in its own web browser. Nothing extra to install; off until it is switched on.</p>
       </div>
       <div class="card">
         <h3>A modern interface</h3>
-        <p>Drawn with Direct2D and DirectWrite: sharp at every display scaling, with dark and light themes, six accent colours, smooth animations and touch scrolling. A full screen view, a mini player and a complete help inside the program.</p>
+        <p>Drawn with Direct2D and DirectWrite: crisp at every display scaling, with dark and light themes, six accent colours, smooth animations and touch scrolling. A full screen view, a mini player and a complete help inside the program.</p>
       </div>
     </div>
     <p class="more"><a href="https://github.com/Aulumic/AulumicNS#what-it-does">The full list of features on GitHub</a></p>
@@ -174,7 +175,7 @@
 <section id="sound" class="alt">
   <div class="wrap">
     <h2>Sound quality, with the numbers</h2>
-    <p class="intro">No promises of a better sound: bit-perfect is bit-perfect. Where Aulumic does change the signal, it says so, and what it adds is measured.</p>
+    <p class="intro">No promises of a better sound: bit-perfect is bit-perfect. Where Aulumic does change the signal, it says so, and what it adds is measured. For comparison: a CD reaches a signal-to-noise ratio of 98 dB, 24-bit audio 146 dB.</p>
     <div class="grid">
       <div class="card">
         <h3>Lossless means identical</h3>
@@ -182,11 +183,23 @@
       </div>
       <div class="card">
         <h3>One calculation, one rounding</h3>
-        <p>Volume, ReplayGain, tone control and resampler are calculated in 64-bit floating point and rounded once, at the very end, with dither.</p>
+        <p>Volume, ReplayGain, tone control and resampler are calculated in high-precision 64-bit floating point and rounded only once, at the very end. Dither makes that last step free of distortion.</p>
       </div>
       <div class="card">
-        <h3>Measured, not promised</h3>
-        <p>What the resampler adds stays below -150 dB at 24-bit precision. PCM to DSD adds noise at -118 dB for DSD64 and below -200 dB from DSD256 on.</p>
+        <h3>A resampler far below hearing</h3>
+        <p>When resampling is switched on, the result stays clean to below -150 dB at the default quality, High (24-bit), and below -200 dB at Ultra high (32-bit) for the usual conversions. The level in the audible range is right to within 0.001 dB.</p>
+      </div>
+      <div class="card">
+        <h3>PCM to DSD</h3>
+        <p>Any file can go to the DAC as DSD64 up to DSD512. Its signal-to-noise ratio in the audible range is 118 dB for DSD64, 168 dB for DSD128 and over 200 dB from DSD256 on, with no harmonics or idle tones. A CD reaches 98 dB.</p>
+      </div>
+      <div class="card">
+        <h3>No clipping</h3>
+        <p>With automatic headroom, an album whose peaks would clip after processing is lowered by exactly what it needs. Nothing is clipped and nothing is limited.</p>
+      </div>
+      <div class="card">
+        <h3>A precise tone control</h3>
+        <p>The tone control's own error lies below -230 dB, far below the last bit of a 32-bit DAC at -186 dB.</p>
       </div>
     </div>
     <p class="more"><a href="https://github.com/Aulumic/AulumicNS#sound-quality">The numbers on GitHub</a> &middot; <a href="https://github.com/Aulumic/AulumicNS/blob/main/PcmToDsd_Measurements.txt">PCM to DSD in detail</a></p>
@@ -196,14 +209,14 @@
   <div class="wrap split">
     <div>
       <h2>Aulumic Converter</h2>
-      <p>A second program in the same download. It turns music files into FLAC, WAV, AIFF or DSF, and reads everything Aulumic plays.</p>
+      <p>A second program in the same download (AulumicConverter.exe). It converts all the music files that Aulumic can play into FLAC, WAV, AIFF or DSF.</p>
       <ul class="plain">
-        <li>Changes the sample rate or bit depth, or keeps them.</li>
-        <li>Converts PCM to DSD and back.</li>
+        <li>Optionally changes the sample rate or bit depth.</li>
+        <li>Can convert PCM to DSD and back.</li>
         <li>Copies tags and covers along; cue tracks become files of their own.</li>
-        <li>Never touches the original files.</li>
+        <li>Does not touch the original files.</li>
       </ul>
-      <p>It starts on its own, or from Aulumic: right-click an album or a selection and choose Tools &gt; Convert to another format.</p>
+      <p>It can be used independently, or started from within Aulumic: right-click an album or a selection and choose Tools &gt; Convert to another format.</p>
     </div>
     <figure class="shot">
       <a href="img/converter.png"><img src="img/converter.png" width="1770" height="1063" loading="lazy" alt="Aulumic Converter with an album in its list and the FLAC settings at the right"></a>
@@ -214,7 +227,7 @@
 <section id="limits" class="alt">
   <div class="wrap">
     <h2>What it doesn't do</h2>
-    <p class="intro">Aulumic plays music files, unchanged, on Windows. It has no streaming services, internet radio or UPnP, no multichannel output and no plugins. The <a href="https://github.com/Aulumic/AulumicNS#what-it-doesnt-do">full list is on GitHub</a>.</p>
+    <p class="intro">The primary goal of Aulumic is to play music files, unchanged, on Windows. It has no streaming services, internet radio or UPnP, no multichannel output and no plugins. The full <a href="https://github.com/Aulumic/AulumicNS#what-it-doesnt-do">'doesn't do' list is on GitHub</a>.</p>
   </div>
 </section>
 <section id="download">
@@ -254,10 +267,10 @@
 <section id="community">
   <div class="wrap">
     <h2>Community and support</h2>
-    <p class="intro">Aulumic is a hobby project of a retired developer, shared as it is. There's no support and no promise of fixes or new features, but reports and wishes are read.</p>
+    <p class="intro">Aulumic is a project of a retired developer, shared 'as is'. There's no support and no promise of fixes or new features, but reports and wishes are read.</p>
     <div class="grid">
       <div class="card">
-        <h3>Faults</h3>
+        <h3>Problems</h3>
         <p>Report them under <a href="https://github.com/Aulumic/AulumicNS/issues">Issues on GitHub</a>.</p>
       </div>
       <div class="card">
