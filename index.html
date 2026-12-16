@@ -23,7 +23,7 @@
   "applicationCategory": "MultimediaApplication",
   "applicationSubCategory": "Music player",
   "operatingSystem": "Windows 10, Windows 11",
-  "softwareVersion": "1.1.0.31",
+  "softwareVersion": "1.1.0.32",
   "url": "https://aulumic.nl/",
   "downloadUrl": "https://github.com/Aulumic/AulumicNS/releases/latest",
   "screenshot": "https://aulumic.nl/img/02-dark-playing.png",
@@ -112,11 +112,11 @@
       </div>
       <div class="card">
         <h3>File formats and DSD</h3>
-        <p>Aulumic plays FLAC (.flac), WAV (.wav), AIFF (.aiff), Apple Lossless (ALAC, .m4a), Monkey's Audio (APE, .ape), MP3 (.mp3), AAC (.m4a, .aac), Ogg Vorbis (.ogg), Opus (.opus) and cue sheets (.cue). DSD is played from DSF and DFF files as native DSD, DoP or PCM; PCM to DSD is also an option.</p>
+        <p>Aulumic plays FLAC (.flac), WAV (.wav), AIFF (.aiff), Apple Lossless (ALAC, .m4a), Monkey's Audio (APE, .ape), WMA Lossless (.wma), MP3 (.mp3), AAC (.m4a, .aac), Ogg Vorbis (.ogg), Opus (.opus) and cue sheets (.cue). DSD is played from DSF and DFF files as native DSD, DoP or PCM; PCM to DSD is also an option.</p>
       </div>
       <div class="card">
         <h3>Sound tools</h3>
-        <p>Gapless playback between tracks. ReplayGain with a built-in scanner, automatic headroom against clipping, a high-quality resampler and a five-band tone control, each of which can be switched off. Aulumic Converter, in the same download, converts music files to FLAC, WAV, AIFF, DSF or APE.</p>
+        <p>Gapless playback between tracks. ReplayGain with a built-in scanner, automatic headroom against clipping, a high-quality resampler and an EQ: a 5-band EQ, or a parametric EQ that imports headphone and room correction profiles from AutoEq, Equalizer APO and Room EQ Wizard. Each of them can be switched off. Aulumic Converter, in the same download, converts music files to FLAC, WAV, AIFF, DSF or APE.</p>
       </div>
       <div class="card">
         <h3>Library and playlists</h3>
@@ -161,8 +161,8 @@
         <figcaption>The Signal Path: every stage between the file and the DAC.</figcaption>
       </figure>
       <figure class="shot small">
-        <a href="img/46-tone-control.png"><img src="img/46-tone-control.png" width="828" height="834" loading="lazy" alt="The Tone Control window with five bands and its curve"></a>
-        <figcaption>The Tone Control with its curve.</figcaption>
+        <a href="img/58-equalizer.png"><img src="img/58-equalizer.png" width="948" height="954" loading="lazy" alt="The EQ window: the parametric EQ with a headphone profile, its curve and its filters"></a>
+        <figcaption>The EQ with a headphone profile.</figcaption>
       </figure>
       <figure class="shot small">
         <a href="img/54-mini-player.png"><img src="img/54-mini-player.png" width="630" height="168" loading="lazy" alt="The mini player"></a>
@@ -183,11 +183,11 @@
       </div>
       <div class="card">
         <h3>One calculation, one rounding</h3>
-        <p>Volume, ReplayGain, tone control and resampler are calculated in high-precision 64-bit floating point and rounded only once, at the very end. Dither makes that last step free of distortion.</p>
+        <p>Volume, ReplayGain, EQ and resampler are calculated in high-precision 64-bit floating point and rounded only once, at the very end. Dither makes that last step free of distortion.</p>
       </div>
       <div class="card">
         <h3>A resampler far below hearing</h3>
-        <p>When resampling is switched on, the result stays clean to below -150 dB at the default quality, High (24-bit), and below -200 dB at Ultra high (32-bit) for the usual conversions. The level in the audible range is right to within 0.001 dB.</p>
+        <p>When resampling is switched on, what it adds stays below -154 dB at the default quality, High, and below -203 dB at Ultra high when the player converts up within a rate family (44.1 kHz to 88.2 kHz and higher). The band from 20 Hz to 20 kHz comes out exactly as it went in, and its level is right to within 0.0012 dB.</p>
       </div>
       <div class="card">
         <h3>PCM to DSD</h3>
@@ -198,11 +198,11 @@
         <p>With automatic headroom, an album whose peaks would clip after processing is lowered by exactly what it needs. Nothing is clipped and nothing is limited.</p>
       </div>
       <div class="card">
-        <h3>A precise tone control</h3>
-        <p>The tone control's own error lies below -230 dB, far below the last bit of a 32-bit DAC at -186 dB.</p>
+        <h3>A precise 5-band EQ</h3>
+        <p>The 5-band EQ's own error lies below -230 dB, far below the last bit of a 32-bit DAC at -186 dB.</p>
       </div>
     </div>
-    <p class="more"><a href="https://github.com/Aulumic/AulumicNS#sound-quality">The numbers on GitHub</a> &middot; <a href="https://github.com/Aulumic/AulumicNS/blob/main/PcmToDsd_Measurements.txt">PCM to DSD in detail</a></p>
+    <p class="more"><a href="https://github.com/Aulumic/AulumicNS#sound-quality">The numbers on GitHub</a> &middot; <a href="https://github.com/Aulumic/AulumicNS/blob/main/Resampler_Measurements.txt">The resampler in detail</a> &middot; <a href="https://github.com/Aulumic/AulumicNS/blob/main/PcmToDsd_Measurements.txt">PCM to DSD in detail</a></p>
   </div>
 </section>
 <section id="converter">
@@ -240,8 +240,8 @@
     </div>
     <!-- latest:start (written by UpdateVersion.ps1, do not edit by hand) -->
     <div class="latest">
-      <p class="latest-title"><strong>Latest version: 1.1.0.31</strong> <span>(13 December 2026)</span></p>
-      <p>This version plays Ogg Vorbis and Opus files, and Aulumic Converter can now make APE files. A device that refuses a sample rate is now asked which rates it takes, and a new setting adds a moment of silence when the sample rate changes. <a href="https://github.com/Aulumic/AulumicNS/releases/tag/v1.1.0.31">All changes of this version</a></p>
+      <p class="latest-title"><strong>Latest version: 1.1.0.32</strong> <span>(16 December 2026)</span></p>
+      <p>This version adds an EQ of two kinds: the 5-band EQ, which is the tone control of before, and a new parametric EQ that imports headphone and room correction profiles. Aulumic also plays WMA Lossless files now, and the measurements of the resampler are published with every number. <a href="https://github.com/Aulumic/AulumicNS/releases/tag/v1.1.0.32">All changes of this version</a></p>
     </div>
     <!-- latest:end -->
     <ol class="steps">      <li>Download AulumicNS-&lt;version&gt;-win64.zip from the releases page.</li>
